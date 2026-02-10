@@ -5,9 +5,6 @@
   "version": "1.0.0",
   "description": "A browser extension to replace MiniBlox tools with custom textures for 530 subs!",
   "author": "Not_BlitzX",
-  "background": {
-    "service_worker": "background.js"
-  },
   "icons": {
     "128": "b2b_logo.png"
   },
@@ -18,5 +15,11 @@
     "https://miniblox.io/*",
     "https://miniblox.online/*",
     "https://raw.githubusercontent.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://miniblox.io/*", "https://miniblox.online/*"],
+      "js": ["texturepack.js"]
+    }
   ]
 }
